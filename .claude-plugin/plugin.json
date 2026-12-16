@@ -1,13 +1,13 @@
 {
   "name": "humanizer",
   "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
-  "version": "5.0.0",
+  "version": "5.1.0",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "Zizhan Ma (based on blader/humanizer by Siqi Chen)",
+    "url": "https://github.com/zzma2"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/zzma2/humanizer",
+  "repository": "https://github.com/zzma2/humanizer",
   "license": "MIT",
   "keywords": ["writing", "editing", "humanize", "prose", "style"],
   "skills": ["./"]

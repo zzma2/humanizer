@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "humanizer",
   "owner": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "zzma2",
+    "url": "https://github.com/zzma2"
   },
   "description": "Install Humanizer as a Claude plugin.",
   "plugins": [
